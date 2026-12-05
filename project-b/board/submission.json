@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-05T14:20:23.490Z",
+  "savedAt": "2026-12-05T14:21:36.875Z",
   "groups": [
     {
       "id": "c6c5cc00-80d2-41c1-bdc9-2ffa1a7582bc",
@@ -103,8 +103,8 @@
     "ambiguity1": "Requirement: Allow students to auction items instead of only setting a fixed price when selling.\nWhy it is vague: It does not specify auction duration, starting price or minimum bid increment rules, reserve/buy-now behavior, or what happens if a winning bidder fails to show up or complete the handoff.",
     "ambiguity2": "Requirement: Suggest \"Safe Exchange Zones\" (such as the library lobby) for physical meetups and force users to select one before chatting.\nWhy it is vague: It does not define how safe zones are curated or verified (e.g., camera coverage, campus security hours), how the app suggests a zone, or whether users can switch zones later without restarting the chat.",
     "conflictSolution": "Conflict: The University Legal Team states that the university is not a bank and cannot process payments through the app (students must pay via Venmo or cash), whereas the Student Union President wants a 2% transaction fee to fund club activities.\nProposed Solution: Keep the app completely out of payment processing and escrow—payments remain peer-to-peer via Venmo or cash outside the platform so legal/banking restrictions are respected. To support club funding legally, explore a non-payment-processing alternative approved by University Legal (such as optional club sponsorship/featured listing packages or separate student-union grant allocation) rather than taking a 2% cut of transactions.",
-    "nfr1": "Security & Auditability: Students must never be able to view another student's schedule, and every manual prerequisite override by an advisor must be logged for auditing.",
-    "nfr2": "Data Consistency & Live Integration: Course prerequisite checks and current-term seat availability must synchronize with the live database so students cannot enroll in full sections.",
-    "nfr3": "Usability: The roadmap builder must provide a drag-and-drop calendar layout with clear visual conflict and 8:00 AM class warnings."
+    "nfr1": "Security & Access Control: Account registration and access must be restricted to valid .edu email addresses so off-campus individuals cannot create accounts.",
+    "nfr2": "Safety: Physical meetups must encourage and require selecting a designated campus Safe Exchange Zone before initiating chat.",
+    "nfr3": "Usability: Selling workflows must support phone-camera barcode scanning to auto-populate book details (such as ISBN and title) without manual typing."
   }
 }

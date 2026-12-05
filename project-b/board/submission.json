@@ -1,0 +1,110 @@
+{
+  "savedAt": "2026-12-05T14:18:21.046Z",
+  "groups": [
+    {
+      "id": "c6c5cc00-80d2-41c1-bdc9-2ffa1a7582bc",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "a63a1329-9eef-4815-b0ab-d0d70e5dee4f",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [
+    {
+      "id": "5d6f2096-61e3-4178-b7d9-78474d7e80f0",
+      "title": "US001: High-Availability Course Registration",
+      "description": "As a Student, I want to drag and drop courses into a term calendar and receive a warning for 8:00 AM classes, so that I can check time conflicts and avoid oversleeping. Acceptance Criteria: - Pass: Dragging a course places it on the calendar and highlights time conflicts. - Pass: Selecting an 8:00 AM class shows a visible warning. - Fail: No warning appears for an 8:00 AM class or overlapping time slot.",
+      "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Student"
+    },
+    {
+      "id": "5878cfd0-136c-443d-97b2-a8d2df0b0722",
+      "title": "US002: Real-time Waitlist Updates",
+      "description": "As a Student, I want the system to verify prerequisites before I add a course to my roadmap, so that I do not plan or enroll in courses without required prior coursework. Acceptance Criteria: - Pass: Courses with met prerequisites can be added. - Pass: Missing prerequisites display a clear alert listing unmet courses. - Fail: Unmet prerequisite courses are added without warning or override.",
+      "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student"
+    },
+    {
+      "id": "d3ac4fed-160b-4a2e-abf7-15f08f5336e0",
+      "title": "US003: Multi-Factor Authentication for Portal Login",
+      "description": "As a Student, I want to see live seat availability for the current registration term and be prevented from adding full classes, so that I do not pick sections that are already full. Acceptance Criteria: - Pass: Current-term sections reflect live seat status. - Pass: Full sections in the current term cannot be added without override. - Fail: A full section in the current term is added normally.",
+      "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Administrator/Staff"
+    },
+    {
+      "id": "d2439711-1b86-4626-91e4-6ea9b37cc317",
+      "title": "US004: Modular REST API Course Data Export",
+      "description": "As a Student, I want to plan courses up to 4 years ahead even when future class seat availability is not yet known, so that I can map out a path to graduate on time. Acceptance Criteria: - Pass: Future terms allow placing planned courses when live seat data is unavailable. - Pass: Planned items with unknown seats display a \"Seat Availability TBD\" label. - Fail: Future-semester planning is blocked because seat status is not yet known.",
+      "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Administrator/Staff"
+    },
+    {
+      "id": "75e61019-e99c-4da1-b983-4c7950f58cff",
+      "title": "US005: Event-Driven System Activity Logging",
+      "description": "As an Administrator/Staff, I want to manually override prerequisite rules for special permissions and record every override in an audit log, so that exceptions are handled safely with full traceability. Acceptance Criteria: - Pass: Authorized advisor/admin can override a prerequisite with a reason. - Pass: System logs user, student, course, reason, and timestamp for every override. - Fail: An override happens without an audit log entry or by an unauthorized role.",
+      "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Low",
+      "owner": "Administrator/Staff"
+    },
+    {
+      "id": "e3120f58-8f0f-4cf0-b926-5fddec3e818e",
+      "title": "NFR Epic 1: Availability: The enrollment service must achieve 99.9% uptime during",
+      "description": "Security & Auditability: Students must never be able to view another student's schedule, and every manual prerequisite override by an advisor must be logged with user, timestamp, and reason for auditing.",
+      "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "8e884d82-943c-4847-ba61-f081fec8be6a",
+      "title": "NFR Epic 2: Maintainability: The system codebase must follow modular RESTful API a",
+      "description": "Data Consistency & Live Integration: Course prerequisite checks and current-term seat availability must synchronize with the live database so students cannot enroll in full sections.",
+      "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "4eb748a5-d4aa-4390-907d-4ed18d2a89e1",
+      "title": "NFR Epic 3: Security: Multi-factor authentication (MFA) must be enforced for all a",
+      "description": "Usability: The roadmap builder must provide a drag-and-drop calendar view with clear visual conflict and 8:00 AM class warnings.",
+      "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
+  "analysis": {
+    "ambiguity1": "Requirement: Allow students to auction items instead of only setting a fixed price when selling.\nWhy it is vague: It does not specify auction duration, starting price or minimum bid increment rules, reserve/buy-now behavior, or what happens if a winning bidder fails to show up or complete the handoff.",
+    "ambiguity2": "Requirement: \"Automated roadmap builder\" to help students graduate on time without taking wrong prerequisites or missing mandatory course slots.\nWhy it is vague: It lacks clear optimization rules (e.g., earliest graduation vs. credit cap per term vs. avoiding 8:00 AM classes) and does not define fallback behavior when a required course is unavailable in a semester.",
+    "conflictSolution": "Conflict: The Registrar requires live database integration that prevents students from adding full classes to their roadmap, whereas the Head of Advising wants students to plan 4 years ahead even when future class capacity/full status is unknown.\nProposed Solution: Separate roadmap planning by time horizon. For the current/upcoming enrollment term, enforce live seat checks and block adding full sections (unless an advisor applies a manual override). For future semesters, allow tentative/planned course placement marked as \"Seat Availability TBD\" and notify/suggest alternatives when registration opens.",
+    "nfr1": "Security & Auditability: Students must never be able to view another student's schedule, and every manual prerequisite override by an advisor must be logged for auditing.",
+    "nfr2": "Data Consistency & Live Integration: Course prerequisite checks and current-term seat availability must synchronize with the live database so students cannot enroll in full sections.",
+    "nfr3": "Usability: The roadmap builder must provide a drag-and-drop calendar layout with clear visual conflict and 8:00 AM class warnings."
+  }
+}

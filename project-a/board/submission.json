@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-05T13:57:05.614Z",
+  "savedAt": "2026-12-05T14:04:22.036Z",
   "groups": [
     {
       "id": "c6c5cc00-80d2-41c1-bdc9-2ffa1a7582bc",
@@ -51,7 +51,7 @@
     {
       "id": "d2439711-1b86-4626-91e4-6ea9b37cc317",
       "title": "US004: Modular REST API Course Data Export",
-      "description": "As a System Administrator, I want standardized RESTful API endpoints for course data, so that external campus systems can integrate seamlessly.\n\nAcceptance Criteria:\n- Pass: API returns structured JSON responses matching OpenAPI specifications.\n- Pass: Endpoints enforce OAuth2 authentication tokens.",
+      "description": "As a Student, I want to plan courses up to 4 years ahead even when future class seat availability is not yet known, so that I can map out a path to graduate on time. Acceptance Criteria: - Pass: Future terms allow placing planned courses when live seat data is unavailable. - Pass: Planned items with unknown seats display a \"Seat Availability TBD\" label. - Fail: Future-semester planning is blocked because seat status is not yet known.",
       "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
       "status": "todo",
       "type": "User Story",

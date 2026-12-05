@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-05T14:24:28.233Z",
+  "savedAt": "2026-12-05T14:26:07.136Z",
   "groups": [
     {
       "id": "c6c5cc00-80d2-41c1-bdc9-2ffa1a7582bc",
@@ -31,7 +31,7 @@
     {
       "id": "5878cfd0-136c-443d-97b2-a8d2df0b0722",
       "title": "US002: Real-time Waitlist Updates",
-      "description": "As a Student, I want the system to verify prerequisites before I add a course to my roadmap, so that I do not plan or enroll in courses without required prior coursework. Acceptance Criteria: - Pass: Courses with met prerequisites can be added. - Pass: Missing prerequisites display a clear alert listing unmet courses. - Fail: Unmet prerequisite courses are added without warning or override.",
+      "description": "As a Student, I want to scan a textbook barcode with my phone camera to auto-fill its ISBN and title, so that I can list items quickly without typing everything manually. Acceptance Criteria: - Pass: Scanning a valid book barcode populates ISBN and title fields automatically. - Pass: Users can review and edit auto-filled fields before publishing. - Fail: Camera scan fails or leaves required fields blank without an option to enter manually.",
       "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
       "status": "todo",
       "type": "User Story",

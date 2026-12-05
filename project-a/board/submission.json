@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-05T14:04:22.036Z",
+  "savedAt": "2026-12-05T14:05:14.380Z",
   "groups": [
     {
       "id": "c6c5cc00-80d2-41c1-bdc9-2ffa1a7582bc",
@@ -61,7 +61,7 @@
     {
       "id": "75e61019-e99c-4da1-b983-4c7950f58cff",
       "title": "US005: Event-Driven System Activity Logging",
-      "description": "As an IT Auditor, I want administrative actions logged via message queues, so that system events are tracked without degrading live database performance.\n\nAcceptance Criteria:\n- Pass: Audit logs are pushed asynchronously to a message broker.\n- Pass: Database write performance remains under 100ms during heavy logging.",
+      "description": "As an Administrator/Staff, I want to manually override prerequisite rules for special permissions and record every override in an audit log, so that exceptions are handled safely with full traceability. Acceptance Criteria: - Pass: Authorized advisor/admin can override a prerequisite with a reason. - Pass: System logs user, student, course, reason, and timestamp for every override. - Fail: An override happens without an audit log entry or by an unauthorized role.",
       "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
       "status": "todo",
       "type": "User Story",

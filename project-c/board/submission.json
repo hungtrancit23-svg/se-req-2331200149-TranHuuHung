@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-05T14:37:28.248Z",
+  "savedAt": "2026-12-05T14:38:14.194Z",
   "groups": [
     {
       "id": "c6c5cc00-80d2-41c1-bdc9-2ffa1a7582bc",
@@ -51,7 +51,7 @@
     {
       "id": "d2439711-1b86-4626-91e4-6ea9b37cc317",
       "title": "US004: Modular REST API Course Data Export",
-      "description": "As a Student, I want the app to suggest Safe Exchange Zones and require selecting one before I start chatting, so that in-person meetups happen in safer campus locations. Acceptance Criteria: - Pass: Suggested Safe Exchange Zones are displayed before chat opens. - Pass: Selecting a Safe Exchange Zone enables the chat thread for the meetup. - Fail: Users can start chatting for an in-person exchange without selecting a Safe Exchange Zone.",
+      "description": "As a Student, I want to track my order status and receive a notification when my food is ready for pickup, so that I know the exact moment to head to the dining counter. Acceptance Criteria: - Pass: Order status updates from received/preparing to ready for pickup. - Pass: A notification is triggered when the order reaches ready status. - Fail: Order becomes ready without updating status or sending a ready notification.",
       "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
       "status": "todo",
       "type": "User Story",

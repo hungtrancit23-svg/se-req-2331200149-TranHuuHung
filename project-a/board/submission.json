@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-05T13:56:12.254Z",
+  "savedAt": "2026-12-05T13:57:05.614Z",
   "groups": [
     {
       "id": "c6c5cc00-80d2-41c1-bdc9-2ffa1a7582bc",
@@ -41,7 +41,7 @@
     {
       "id": "d3ac4fed-160b-4a2e-abf7-15f08f5336e0",
       "title": "US003: Multi-Factor Authentication for Portal Login",
-      "description": "As a User, I want to use Multi-Factor Authentication (MFA) during login, so that my account credentials and academic records remain secure.\n\nAcceptance Criteria:\n- Pass: System prompts for a 6-digit TOTP code upon login.\n- Pass: Reject login attempts with invalid or expired authentication codes.",
+      "description": "As a Student, I want to see live seat availability for the current registration term and be prevented from adding full classes, so that I do not pick sections that are already full. Acceptance Criteria: - Pass: Current-term sections reflect live seat status. - Pass: Full sections in the current term cannot be added without override. - Fail: A full section in the current term is added normally.",
       "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
       "status": "todo",
       "type": "User Story",

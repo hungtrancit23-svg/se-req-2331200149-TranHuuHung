@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-05T13:40:43.116Z",
+  "savedAt": "2026-12-05T13:43:45.012Z",
   "groups": [
     {
       "id": "c6c5cc00-80d2-41c1-bdc9-2ffa1a7582bc",
@@ -101,7 +101,7 @@
   ],
   "analysis": {
     "ambiguity1": "Requirement: \"Warn me if I'm choosing a class that starts at 8:00 AM because I will definitely oversleep.\"\nWhy it is vague: It does not specify whether the warning is a dismissible alert or a hard block, whether it applies to all students or only freshmen, or if users can disable/customize the early-hour threshold.",
-    "ambiguity2": "\"Allow advisors to generate summary reports easily.\"\nWhy it is vague: \"Easily\" is subjective and lacks measurable technical UI metrics, export formats (PDF/Excel), or maximum data processing times.",
+    "ambiguity2": "Requirement: \"Automated roadmap builder\" to help students graduate on time without taking wrong prerequisites or missing mandatory course slots.\nWhy it is vague: It lacks clear optimization rules (e.g., earliest graduation vs. credit cap per term vs. avoiding 8:00 AM classes) and does not define fallback behavior when a required course is unavailable in a semester.",
     "conflictSolution": "Conflict: Department Heads want instant real-time data sync across all campus systems, whereas System Architects require asynchronous batch sync to prevent database deadlocks and high server loads.\nSolution: Implement an event-driven architecture using message queues (e.g., RabbitMQ/Kafka) to stream updates with near real-time eventual consistency without blocking direct database transactions.",
     "nfr1": "Availability: The enrollment service must achieve 99.9% uptime during the official registration week.",
     "nfr2": "Maintainability: The system codebase must follow modular RESTful API architecture with comprehensive API documentation.",

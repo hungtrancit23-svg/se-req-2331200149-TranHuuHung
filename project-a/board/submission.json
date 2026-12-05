@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-05T13:43:45.012Z",
+  "savedAt": "2026-12-05T13:45:36.022Z",
   "groups": [
     {
       "id": "c6c5cc00-80d2-41c1-bdc9-2ffa1a7582bc",
@@ -102,7 +102,7 @@
   "analysis": {
     "ambiguity1": "Requirement: \"Warn me if I'm choosing a class that starts at 8:00 AM because I will definitely oversleep.\"\nWhy it is vague: It does not specify whether the warning is a dismissible alert or a hard block, whether it applies to all students or only freshmen, or if users can disable/customize the early-hour threshold.",
     "ambiguity2": "Requirement: \"Automated roadmap builder\" to help students graduate on time without taking wrong prerequisites or missing mandatory course slots.\nWhy it is vague: It lacks clear optimization rules (e.g., earliest graduation vs. credit cap per term vs. avoiding 8:00 AM classes) and does not define fallback behavior when a required course is unavailable in a semester.",
-    "conflictSolution": "Conflict: Department Heads want instant real-time data sync across all campus systems, whereas System Architects require asynchronous batch sync to prevent database deadlocks and high server loads.\nSolution: Implement an event-driven architecture using message queues (e.g., RabbitMQ/Kafka) to stream updates with near real-time eventual consistency without blocking direct database transactions.",
+    "conflictSolution": "Conflict: The Registrar requires live database integration that prevents students from adding full classes to their roadmap, whereas the Head of Advising wants students to plan 4 years ahead even when future class capacity/full status is unknown.\nProposed Solution: Separate roadmap planning by time horizon. For the current/upcoming enrollment term, enforce live seat checks and block adding full sections (unless an advisor applies a manual override). For future semesters, allow tentative/planned course placement marked as \"Seat Availability TBD\" and notify/suggest alternatives when registration opens.",
     "nfr1": "Availability: The enrollment service must achieve 99.9% uptime during the official registration week.",
     "nfr2": "Maintainability: The system codebase must follow modular RESTful API architecture with comprehensive API documentation.",
     "nfr3": "Security: Multi-factor authentication (MFA) must be enforced for all administrative and advisor accounts."

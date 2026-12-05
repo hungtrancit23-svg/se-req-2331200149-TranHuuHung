@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-05T13:54:14.277Z",
+  "savedAt": "2026-12-05T13:56:12.254Z",
   "groups": [
     {
       "id": "c6c5cc00-80d2-41c1-bdc9-2ffa1a7582bc",
@@ -31,7 +31,7 @@
     {
       "id": "5878cfd0-136c-443d-97b2-a8d2df0b0722",
       "title": "US002: Real-time Waitlist Updates",
-      "description": "As a Student, I want real-time notification when a seat opens in a full class, so that I can enroll from the waitlist immediately.\n\nAcceptance Criteria:\n- Pass: System sends an event-driven notification when a seat opens.\n- Pass: Student has a 24-hour window to confirm enrollment before the seat is offered to the next person.",
+      "description": "As a Student, I want the system to verify prerequisites before I add a course to my roadmap, so that I do not plan or enroll in courses without required prior coursework. Acceptance Criteria: - Pass: Courses with met prerequisites can be added. - Pass: Missing prerequisites display a clear alert listing unmet courses. - Fail: Unmet prerequisite courses are added without warning or override.",
       "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
       "status": "todo",
       "type": "User Story",

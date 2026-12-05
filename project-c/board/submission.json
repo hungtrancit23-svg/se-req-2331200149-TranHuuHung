@@ -1,0 +1,110 @@
+{
+  "savedAt": "2026-12-05T14:31:43.977Z",
+  "groups": [
+    {
+      "id": "c6c5cc00-80d2-41c1-bdc9-2ffa1a7582bc",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "a63a1329-9eef-4815-b0ab-d0d70e5dee4f",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [
+    {
+      "id": "5d6f2096-61e3-4178-b7d9-78474d7e80f0",
+      "title": "US001: High-Availability Course Registration",
+      "description": "As a Student, I want to register an account using a valid .edu email address, so that the marketplace remains exclusive to campus members. Acceptance Criteria: - Pass: Valid .edu email addresses complete verification and create an account. - Pass: Non-.edu email addresses are rejected with a clear message. - Fail: An account is created with a non-.edu email address.",
+      "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Student"
+    },
+    {
+      "id": "5878cfd0-136c-443d-97b2-a8d2df0b0722",
+      "title": "US002: Real-time Waitlist Updates",
+      "description": "As a Student, I want to scan a textbook barcode with my phone camera to auto-fill its ISBN and title, so that I can list items quickly without typing everything manually. Acceptance Criteria: - Pass: Scanning a valid book barcode populates ISBN and title fields automatically. - Pass: Users can review and edit auto-filled fields before publishing. - Fail: Camera scan fails or leaves required fields blank without an option to enter manually.",
+      "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student"
+    },
+    {
+      "id": "d3ac4fed-160b-4a2e-abf7-15f08f5336e0",
+      "title": "US003: Multi-Factor Authentication for Portal Login",
+      "description": "As a Student, I want to list an item for either a fixed price or an auction, so that I can choose the selling format that best fits my item. Acceptance Criteria: - Pass: Sellers can select fixed-price or auction mode when creating a listing. - Pass: Auction listings display current bid/end state clearly to viewers. - Fail: A listing is published with missing pricing or auction parameters.",
+      "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Administrator/Staff"
+    },
+    {
+      "id": "d2439711-1b86-4626-91e4-6ea9b37cc317",
+      "title": "US004: Modular REST API Course Data Export",
+      "description": "As a Student, I want the app to suggest Safe Exchange Zones and require selecting one before I start chatting, so that in-person meetups happen in safer campus locations. Acceptance Criteria: - Pass: Suggested Safe Exchange Zones are displayed before chat opens. - Pass: Selecting a Safe Exchange Zone enables the chat thread for the meetup. - Fail: Users can start chatting for an in-person exchange without selecting a Safe Exchange Zone.",
+      "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Administrator/Staff"
+    },
+    {
+      "id": "75e61019-e99c-4da1-b983-4c7950f58cff",
+      "title": "US005: Event-Driven System Activity Logging",
+      "description": "As an Administrator/Staff, I want to manage the list of approved Safe Exchange Zones and moderate reported listings or accounts, so that campus safety and community rules are enforced. Acceptance Criteria: - Pass: Admin/staff can add, edit, or deactivate Safe Exchange Zones. - Pass: Admin/staff can review flagged items/users and take moderation action. - Fail: Unauthorized users can modify Safe Exchange Zones or moderation actions fail to save.",
+      "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Low",
+      "owner": "Administrator/Staff"
+    },
+    {
+      "id": "e3120f58-8f0f-4cf0-b926-5fddec3e818e",
+      "title": "NFR Epic 1: Availability: The enrollment service must achieve 99.9% uptime during",
+      "description": "Security & Access Control: Account registration and access must be restricted to valid .edu email addresses so off-campus individuals cannot create accounts.",
+      "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "8e884d82-943c-4847-ba61-f081fec8be6a",
+      "title": "NFR Epic 2: Maintainability: The system codebase must follow modular RESTful API a",
+      "description": "Safety: Physical meetups must encourage and require selecting a designated campus Safe Exchange Zone before initiating chat.",
+      "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "4eb748a5-d4aa-4390-907d-4ed18d2a89e1",
+      "title": "NFR Epic 3: Security: Multi-factor authentication (MFA) must be enforced for all a",
+      "description": "Usability: Selling workflows must support phone-camera barcode scanning to auto-populate book details (such as ISBN and title) without manual typing.",
+      "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
+  "analysis": {
+    "ambiguity1": "Requirement: Allow students to place a \"Group Order\" where a club or study group orders together and pays separately.\nWhy it is vague: It does not specify how split payments or unpaid shares are handled, whether all members must confirm before the order is sent to the kitchen, or how pickup/delivery is coordinated for a single group order.",
+    "ambiguity2": "Requirement: Suggest \"Safe Exchange Zones\" (such as the library lobby) for physical meetups and force users to select one before chatting.\nWhy it is vague: It does not define how safe zones are curated or verified (e.g., camera coverage, campus security hours), how the app suggests a zone, or whether users can switch zones later without restarting the chat.",
+    "conflictSolution": "Conflict: The University Legal Team states that the university is not a bank and cannot process payments through the app (students must pay via Venmo or cash), whereas the Student Union President wants a 2% transaction fee to fund club activities.\nProposed Solution: Keep the app completely out of payment processing and escrow—payments remain peer-to-peer via Venmo or cash outside the platform so legal/banking restrictions are respected. To support club funding legally, explore a non-payment-processing alternative approved by University Legal (such as optional club sponsorship/featured listing packages or separate student-union grant allocation) rather than taking a 2% cut of transactions.",
+    "nfr1": "Security & Access Control: Account registration and access must be restricted to valid .edu email addresses so off-campus individuals cannot create accounts.",
+    "nfr2": "Safety: Physical meetups must encourage and require selecting a designated campus Safe Exchange Zone before initiating chat.",
+    "nfr3": "Usability: Selling workflows must support phone-camera barcode scanning to auto-populate book details (such as ISBN and title) without manual typing."
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-05T14:36:46.968Z",
+  "savedAt": "2026-12-05T14:37:28.248Z",
   "groups": [
     {
       "id": "c6c5cc00-80d2-41c1-bdc9-2ffa1a7582bc",
@@ -41,7 +41,7 @@
     {
       "id": "d3ac4fed-160b-4a2e-abf7-15f08f5336e0",
       "title": "US003: Multi-Factor Authentication for Portal Login",
-      "description": "As a Student, I want to list an item for either a fixed price or an auction, so that I can choose the selling format that best fits my item. Acceptance Criteria: - Pass: Sellers can select fixed-price or auction mode when creating a listing. - Pass: Auction listings display current bid/end state clearly to viewers. - Fail: A listing is published with missing pricing or auction parameters.",
+      "description": "As a Student, I want to create and join a group order for my club or study group with clear item and share tracking, so that we can order together in one coordinated pickup. Acceptance Criteria: - Pass: Group members can add their items to a shared group order before submission. - Pass: Each member's item total and payment/confirmation status are displayed clearly. - Fail: Group order submits with unresolved/missing member details or unclear totals.",
       "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
       "status": "todo",
       "type": "User Story",

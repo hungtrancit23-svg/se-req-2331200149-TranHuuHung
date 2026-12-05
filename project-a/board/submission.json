@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-05T13:47:48.393Z",
+  "savedAt": "2026-12-05T13:54:14.277Z",
   "groups": [
     {
       "id": "c6c5cc00-80d2-41c1-bdc9-2ffa1a7582bc",
@@ -21,7 +21,7 @@
     {
       "id": "5d6f2096-61e3-4178-b7d9-78474d7e80f0",
       "title": "US001: High-Availability Course Registration",
-      "description": "As a Student, I want to register for classes during peak hours without server crashes, so that I can secure my required schedule on time.\n\nAcceptance Criteria:\n- Pass: System processes registration requests during peak hours without 500 server errors.\n- Pass: User receives immediate confirmation or queue position upon submission.",
+      "description": "As a Student, I want to drag and drop courses into a term calendar and receive a warning for 8:00 AM classes, so that I can check time conflicts and avoid oversleeping. Acceptance Criteria: - Pass: Dragging a course places it on the calendar and highlights time conflicts. - Pass: Selecting an 8:00 AM class shows a visible warning. - Fail: No warning appears for an 8:00 AM class or overlapping time slot.",
       "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
       "status": "todo",
       "type": "User Story",

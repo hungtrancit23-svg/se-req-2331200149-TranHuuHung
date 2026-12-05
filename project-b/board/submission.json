@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-05T14:26:07.136Z",
+  "savedAt": "2026-12-05T14:27:03.620Z",
   "groups": [
     {
       "id": "c6c5cc00-80d2-41c1-bdc9-2ffa1a7582bc",
@@ -41,7 +41,7 @@
     {
       "id": "d3ac4fed-160b-4a2e-abf7-15f08f5336e0",
       "title": "US003: Multi-Factor Authentication for Portal Login",
-      "description": "As a Student, I want to see live seat availability for the current registration term and be prevented from adding full classes, so that I do not pick sections that are already full. Acceptance Criteria: - Pass: Current-term sections reflect live seat status. - Pass: Full sections in the current term cannot be added without override. - Fail: A full section in the current term is added normally.",
+      "description": "As a Student, I want to list an item for either a fixed price or an auction, so that I can choose the selling format that best fits my item. Acceptance Criteria: - Pass: Sellers can select fixed-price or auction mode when creating a listing. - Pass: Auction listings display current bid/end state clearly to viewers. - Fail: A listing is published with missing pricing or auction parameters.",
       "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
       "status": "todo",
       "type": "User Story",

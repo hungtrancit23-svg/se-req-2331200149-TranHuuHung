@@ -1,0 +1,110 @@
+{
+  "savedAt": "2026-12-05T13:40:43.116Z",
+  "groups": [
+    {
+      "id": "c6c5cc00-80d2-41c1-bdc9-2ffa1a7582bc",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "a63a1329-9eef-4815-b0ab-d0d70e5dee4f",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [
+    {
+      "id": "5d6f2096-61e3-4178-b7d9-78474d7e80f0",
+      "title": "US001: High-Availability Course Registration",
+      "description": "As a Student, I want to register for classes during peak hours without server crashes, so that I can secure my required schedule on time.\n\nAcceptance Criteria:\n- Pass: System processes registration requests during peak hours without 500 server errors.\n- Pass: User receives immediate confirmation or queue position upon submission.",
+      "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Student"
+    },
+    {
+      "id": "5878cfd0-136c-443d-97b2-a8d2df0b0722",
+      "title": "US002: Real-time Waitlist Updates",
+      "description": "As a Student, I want real-time notification when a seat opens in a full class, so that I can enroll from the waitlist immediately.\n\nAcceptance Criteria:\n- Pass: System sends an event-driven notification when a seat opens.\n- Pass: Student has a 24-hour window to confirm enrollment before the seat is offered to the next person.",
+      "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student"
+    },
+    {
+      "id": "d3ac4fed-160b-4a2e-abf7-15f08f5336e0",
+      "title": "US003: Multi-Factor Authentication for Portal Login",
+      "description": "As a User, I want to use Multi-Factor Authentication (MFA) during login, so that my account credentials and academic records remain secure.\n\nAcceptance Criteria:\n- Pass: System prompts for a 6-digit TOTP code upon login.\n- Pass: Reject login attempts with invalid or expired authentication codes.",
+      "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Administrator/Staff"
+    },
+    {
+      "id": "d2439711-1b86-4626-91e4-6ea9b37cc317",
+      "title": "US004: Modular REST API Course Data Export",
+      "description": "As a System Administrator, I want standardized RESTful API endpoints for course data, so that external campus systems can integrate seamlessly.\n\nAcceptance Criteria:\n- Pass: API returns structured JSON responses matching OpenAPI specifications.\n- Pass: Endpoints enforce OAuth2 authentication tokens.",
+      "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Administrator/Staff"
+    },
+    {
+      "id": "75e61019-e99c-4da1-b983-4c7950f58cff",
+      "title": "US005: Event-Driven System Activity Logging",
+      "description": "As an IT Auditor, I want administrative actions logged via message queues, so that system events are tracked without degrading live database performance.\n\nAcceptance Criteria:\n- Pass: Audit logs are pushed asynchronously to a message broker.\n- Pass: Database write performance remains under 100ms during heavy logging.",
+      "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Low",
+      "owner": "Administrator/Staff"
+    },
+    {
+      "id": "e3120f58-8f0f-4cf0-b926-5fddec3e818e",
+      "title": "NFR Epic 1: Availability: The enrollment service must achieve 99.9% uptime during ",
+      "description": "Availability: The enrollment service must achieve 99.9% uptime during the official registration week.",
+      "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "8e884d82-943c-4847-ba61-f081fec8be6a",
+      "title": "NFR Epic 2: Maintainability: The system codebase must follow modular RESTful API a",
+      "description": "Maintainability: The system codebase must follow modular RESTful API architecture with comprehensive API documentation.",
+      "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "4eb748a5-d4aa-4390-907d-4ed18d2a89e1",
+      "title": "NFR Epic 3: Security: Multi-factor authentication (MFA) must be enforced for all a",
+      "description": "Security: Multi-factor authentication (MFA) must be enforced for all administrative and advisor accounts.",
+      "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
+  "analysis": {
+    "ambiguity1": "Requirement: \"Warn me if I'm choosing a class that starts at 8:00 AM because I will definitely oversleep.\"\nWhy it is vague: It does not specify whether the warning is a dismissible alert or a hard block, whether it applies to all students or only freshmen, or if users can disable/customize the early-hour threshold.",
+    "ambiguity2": "\"Allow advisors to generate summary reports easily.\"\nWhy it is vague: \"Easily\" is subjective and lacks measurable technical UI metrics, export formats (PDF/Excel), or maximum data processing times.",
+    "conflictSolution": "Conflict: Department Heads want instant real-time data sync across all campus systems, whereas System Architects require asynchronous batch sync to prevent database deadlocks and high server loads.\nSolution: Implement an event-driven architecture using message queues (e.g., RabbitMQ/Kafka) to stream updates with near real-time eventual consistency without blocking direct database transactions.",
+    "nfr1": "Availability: The enrollment service must achieve 99.9% uptime during the official registration week.",
+    "nfr2": "Maintainability: The system codebase must follow modular RESTful API architecture with comprehensive API documentation.",
+    "nfr3": "Security: Multi-factor authentication (MFA) must be enforced for all administrative and advisor accounts."
+  }
+}

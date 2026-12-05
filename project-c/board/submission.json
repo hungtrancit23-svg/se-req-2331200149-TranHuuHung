@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-05T14:39:00.215Z",
+  "savedAt": "2026-12-05T14:40:15.577Z",
   "groups": [
     {
       "id": "c6c5cc00-80d2-41c1-bdc9-2ffa1a7582bc",
@@ -71,7 +71,7 @@
     {
       "id": "e3120f58-8f0f-4cf0-b926-5fddec3e818e",
       "title": "NFR Epic 1: Availability: The enrollment service must achieve 99.9% uptime during",
-      "description": "Security & Access Control: Account registration and access must be restricted to valid .edu email addresses so off-campus individuals cannot create accounts.",
+      "description": "Reliability & Peak Performance: Ordering and kitchen queue updates must remain responsive and reliable during peak campus dining hours (such as the 12:00 PM–1:00 PM lunch rush).",
       "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
       "status": "todo",
       "type": "Epic",
@@ -81,7 +81,7 @@
     {
       "id": "8e884d82-943c-4847-ba61-f081fec8be6a",
       "title": "NFR Epic 2: Maintainability: The system codebase must follow modular RESTful API a",
-      "description": "Safety: Physical meetups must encourage and require selecting a designated campus Safe Exchange Zone before initiating chat.",
+      "description": "Data Accuracy & Real-Time Sync: Menu item availability (sold-out status) and live kitchen prep-time estimates must stay synchronized with kitchen updates to prevent ordering unavailable items.",
       "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
       "status": "todo",
       "type": "Epic",
@@ -91,7 +91,7 @@
     {
       "id": "4eb748a5-d4aa-4390-907d-4ed18d2a89e1",
       "title": "NFR Epic 3: Security: Multi-factor authentication (MFA) must be enforced for all a",
-      "description": "Usability: Selling workflows must support phone-camera barcode scanning to auto-populate book details (such as ISBN and title) without manual typing.",
+      "description": "Usability: Students must be able to place individual or group orders and select clear pickup windows with minimal steps and clear status feedback.",
       "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
       "status": "todo",
       "type": "Epic",

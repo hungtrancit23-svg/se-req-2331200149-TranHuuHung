@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-05T14:34:21.961Z",
+  "savedAt": "2026-12-05T14:36:01.937Z",
   "groups": [
     {
       "id": "c6c5cc00-80d2-41c1-bdc9-2ffa1a7582bc",
@@ -21,7 +21,7 @@
     {
       "id": "5d6f2096-61e3-4178-b7d9-78474d7e80f0",
       "title": "US001: High-Availability Course Registration",
-      "description": "As a Student, I want to register an account using a valid .edu email address, so that the marketplace remains exclusive to campus members. Acceptance Criteria: - Pass: Valid .edu email addresses complete verification and create an account. - Pass: Non-.edu email addresses are rejected with a clear message. - Fail: An account is created with a non-.edu email address.",
+      "description": "As a Student, I want to view estimated kitchen prep times and choose a pickup time window, so that I can pick up my food right when it is ready without waiting too long. Acceptance Criteria: - Pass: Menu/checkout displays live prep-time estimates and available pickup windows. - Pass: Selecting a pickup window confirms the scheduled pickup time on the order. - Fail: Checkout omits prep-time/pickup window info or allows selecting an unavailable/full slot.",
       "groupId": "106e6e6c-7adc-4914-9140-ec4007a3d26d",
       "status": "todo",
       "type": "User Story",

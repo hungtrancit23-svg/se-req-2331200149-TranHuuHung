@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-05T14:33:23.008Z",
+  "savedAt": "2026-12-05T14:34:21.961Z",
   "groups": [
     {
       "id": "c6c5cc00-80d2-41c1-bdc9-2ffa1a7582bc",
@@ -103,8 +103,8 @@
     "ambiguity1": "Requirement: Allow students to place a \"Group Order\" where a club or study group orders together and pays separately.\nWhy it is vague: It does not specify how split payments or unpaid shares are handled, whether all members must confirm before the order is sent to the kitchen, or how pickup/delivery is coordinated for a single group order.",
     "ambiguity2": "Requirement: Show \"Live Kitchen Prep Time\" so students can pick up food right when it's hot.\nWhy it is vague: It does not define how prep time is calculated (e.g., static average vs. live kitchen queue), how peak-hour spikes or out-of-stock items are reflected, or how accurate the estimate must be.",
     "conflictSolution": "Conflict: Campus Dining Kitchen Managers want orders throttled/paused during the 12:00 PM–1:00 PM lunch rush so kitchen staff aren't overwhelmed, whereas Students want to order anytime and pick up whenever they walk by.\nProposed Solution: Keep ordering open during the 12:00 PM–1:00 PM rush hour instead of hard-blocking students, while using dynamic pickup time slots, live prep-time estimates, and per-slot capacity caps so kitchen throughput stays manageable and students see realistic pickup windows before paying.",
-    "nfr1": "Security & Access Control: Account registration and access must be restricted to valid .edu email addresses so off-campus individuals cannot create accounts.",
-    "nfr2": "Safety: Physical meetups must encourage and require selecting a designated campus Safe Exchange Zone before initiating chat.",
-    "nfr3": "Usability: Selling workflows must support phone-camera barcode scanning to auto-populate book details (such as ISBN and title) without manual typing."
+    "nfr1": "Reliability & Peak Performance: Ordering and kitchen queue updates must remain responsive and reliable during peak campus dining hours (such as the 12:00 PM–1:00 PM lunch rush).",
+    "nfr2": "Data Accuracy & Real-Time Sync: Menu item availability (sold-out status) and live kitchen prep-time estimates must stay synchronized with kitchen updates to prevent ordering unavailable items.",
+    "nfr3": "Usability: Students must be able to place individual or group orders and select clear pickup windows with minimal steps and clear status feedback."
   }
 }
